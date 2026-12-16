@@ -1,0 +1,17 @@
+HEADS A/AD/A/AB
+START */**/*/** CLOSE_V */oo/*/** S/DU/S/SS
+CLOSE_V */##/*/** CLOSE_V */oo/*/** D/DU/S/SS
+CLOSE_V o/oo/*/** OPEN_V @/**/*/** R/UD/S/SS
+OPEN_V #/@@/*/** OPEN_V @/**/*/** R/UD/S/SS
+OPEN_V #/oo/*/** OPEN_V @/##/*/** R/UD/S/SS
+OPEN_V #/__/*/** OPEN_V @/**/*/** R/SS/S/SS
+OPEN_V _/__/*/** START_H */**/*/** S/SS/S/SS
+
+START_H _/__/*/** CLOSE_H _/__/*/oo S/SS/S/RL
+CLOSE_H _/__/*/## CLOSE_H _/__/*/oo S/SS/R/RL
+CLOSE_H _/__/o/oo OPEN_H _/__/@/** S/SS/D/LR
+OPEN_H _/__/*/@@ OPEN_H _/__/@/** S/SS/D/LR
+OPEN_H _/__/_/oo OPEN_H _/__/*/## S/SS/S/LR
+OPEN_H _/__/!/oo OPEN_H _/__/@/## S/SS/D/LR
+OPEN_H _/__/#/__ OPEN_H _/__/@/** S/SS/D/SS
+OPEN_H _/__/_/__ STOP _/__/*/** S/SS/S/SS

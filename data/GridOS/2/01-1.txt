@@ -1,0 +1,8 @@
+HEADS A/AD
+START */** GO_IN */oo S/DU
+GO_IN */## GO_IN */oo D/DU
+GO_IN o/oo GO_OUT @/** R/UD
+GO_OUT #/@@ GO_OUT @/** R/UD
+GO_OUT #/oo GO_OUT @/## R/UD
+GO_OUT #/__ GO_OUT @/** R/SS
+GO_OUT _/__ STOP */** S/SS

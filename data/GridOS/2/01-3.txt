@@ -1,0 +1,33 @@
+HEADS A/AD/A/AB/ADBC
+START */**/*/**/**** CLOSE_V */oo/*/**/**** S/DU/S/SS/SSSS
+CLOSE_V */##/*/**/**** CLOSE_V */oo/*/**/**** D/DU/S/SS/SSSS
+CLOSE_V o/oo/*/**/**** OPEN_V @/**/*/**/**** R/UD/S/SS/SSSS
+OPEN_V #/@@/*/**/**** OPEN_V @/**/*/**/**** R/UD/S/SS/SSSS
+OPEN_V #/oo/*/**/**** OPEN_V @/##/*/**/**** R/UD/S/SS/SSSS
+OPEN_V #/__/*/**/**** OPEN_V @/**/*/**/**** R/SS/S/SS/SSSS
+OPEN_V _/__/*/**/**** START_H */**/*/**/**** S/SS/S/SS/SSSS
+
+START_H _/__/*/**/**** CLOSE_H _/__/*/oo/**** S/SS/S/RL/SSSS
+CLOSE_H _/__/*/##/**** CLOSE_H _/__/*/oo/**** S/SS/R/RL/SSSS
+CLOSE_H _/__/o/oo/**** OPEN_H _/__/@/**/**** S/SS/D/LR/SSSS
+OPEN_H _/__/*/@@/**** OPEN_H _/__/@/**/**** S/SS/D/LR/SSSS
+OPEN_H _/__/_/oo/**** OPEN_H _/__/*/##/**** S/SS/S/LR/SSSS
+OPEN_H _/__/!/oo/**** OPEN_H _/__/@/##/**** S/SS/D/LR/SSSS
+OPEN_H _/__/#/__/**** OPEN_H _/__/@/**/**** S/SS/D/SS/SSSS
+OPEN_H _/__/_/__/**** DIAG_UL 0/__/*/**/**** S/SS/S/SS/SSSS
+
+DIAG_UL 0/__/_/__/!!!! DIAG_UL 1/__/_/__/@*** S/SS/S/SS/RSSS
+DIAG_UL 1/__/_/__/!!!! DIAG_UL 0/__/_/__/**** S/SS/S/SS/DSSS
+DIAG_UL !/__/_/__/_!!! DIAG_DL 0/__/_/__/**** S/SS/S/SS/SSSS
+
+DIAG_DL 0/__/_/__/_!!! DIAG_DL 1/__/_/__/*@** S/SS/S/SS/SRSS
+DIAG_DL 1/__/_/__/_!!! DIAG_DL 0/__/_/__/**** S/SS/S/SS/SUSS
+DIAG_DL !/__/_/__/__!! DIAG_UR 0/__/_/__/**** S/SS/S/SS/SSSS
+
+DIAG_UR 0/__/_/__/__!! DIAG_UR 1/__/_/__/**@* S/SS/S/SS/SSLS
+DIAG_UR 1/__/_/__/__!! DIAG_UR 0/__/_/__/**** S/SS/S/SS/SSDS
+DIAG_UR !/__/_/__/___! DIAG_DR 0/__/_/__/**** S/SS/S/SS/SSSS
+
+DIAG_DR 0/__/_/__/___! DIAG_DR 1/__/_/__/***@ S/SS/S/SS/SSSL
+DIAG_DR 1/__/_/__/___! DIAG_DR 0/__/_/__/**** S/SS/S/SS/SSSU
+DIAG_DR !/__/_/__/____ STOP _/__/_/__/**** S/SS/S/SS/SSSS
