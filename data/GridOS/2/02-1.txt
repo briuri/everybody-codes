@@ -1,0 +1,8 @@
+HEADS AA/B
+START **/* SCAN_R **/* LS/S
+SCAN_R *#/* SCAN_R **/# RR/L
+SCAN_R *./* SCAN_R **/. RR/L
+SCAN_R *|/| RESET **/* SS/S
+SCAN_R __/_ STOP **/* SS/S
+RESET !*/* RESET **/* LL/R
+RESET _*/* SCAN_R **/* DD/D

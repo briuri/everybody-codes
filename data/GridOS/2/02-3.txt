@@ -1,0 +1,34 @@
+HEADS AA/BCD/BD
+START  **/***/.. START  **/***/** LS/SSS/RD
+START  **/***/|- START2 **/***/** SS/SSS/RD
+START2 **/***/.. SCAN   **/***/** SS/SSS/SS
+SCAN   *#/***/** SCAN   **/###/** RR/LLR/SS
+SCAN   *./***/** SCAN   **/.../** RR/LLR/SS
+SCAN   *|/|||/** NEXT   **/***/** SS/SSS/SS
+SCAN   _-/---/** RESET  **/***/** SS/SSS/SS
+NEXT   !*/***/** NEXT   **/***/** LL/RRL/SS
+NEXT   _*/***/** SCAN   **/***/** DD/DUU/SS
+RESET  *!/***/** RESET  **/***/** UU/SSS/SS
+RESET  __/***/** COPY_R **/***/** DD/SSS/SS
+
+COPY_R  *#/***/!* COPY_R  **/***/#* RR/SSS/RS
+COPY_R  *./***/!* COPY_R  **/***/.* RR/SSS/RS
+COPY_R  *|/***/!* COPY_R  **/***/|* RR/SSS/RS
+COPY_R  !!/***/_* NEXT_R  **/***/** SS/SSS/SS
+COPY_R  _-/***/-* COPY_R  **/***/** DD/SSS/DS
+COPY_R  __/***/_* RESET_R **/***/** UU/SSS/SS
+NEXT_R  !*/***/** NEXT_R  **/***/** LL/SSS/LS
+NEXT_R  _#/***/** COPY_R  **/***/** DD/SSS/DS
+NEXT_R  _./***/** COPY_R  **/***/** DD/SSS/DS
+RESET_R *!/***/** RESET_R **/***/** UU/SSS/SS
+RESET_R __/***/** COPY_D  **/***/** DD/SSS/SS
+
+COPY_D *#/***/*! COPY_D **/***/*# RR/SSS/SR
+COPY_D *./***/*! COPY_D **/***/*. RR/SSS/SR
+COPY_D *|/***/*! COPY_D **/***/*| RR/SSS/SR
+COPY_D !_/***/*_ NEXT_D **/***/** SS/SSS/SS
+COPY_D _-/***/*- COPY_D **/***/** DD/SSS/SD
+COPY_D _*/***/*_ STOP   **/***/** UU/SSS/SS
+NEXT_D !*/***/** NEXT_D **/***/** LL/SSS/SL
+NEXT_D _#/***/** COPY_D **/***/** DD/SSS/SD
+NEXT_D _./***/** COPY_D **/***/** DD/SSS/SD
