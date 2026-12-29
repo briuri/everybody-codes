@@ -1,0 +1,30 @@
+HEADS BB/DA
+START !!/#! START **/** SS/DU
+START !!/__ CHECK **/*E SS/DS
+CHECK <</** GO_C  **/** SU/SS
+CHECK >>/** GO_R  **/** SR/SS
+CHECK EE/** STOP  **/** SS/SS
+
+GO_C <</** GO_C   **/** SU/SS
+GO_C <>/** GO_C   **/@* SU/RS
+GO_C <_/** BACK_C #*/** SD/SS
+GO_C <E/** BACK_C #*/** SD/SS
+
+BACK_C #</** BACK_C **/** SD/SS
+BACK_C #>/** BACK_C **/** SD/SS
+BACK_C ##/** SHIFT1 **/** RR/SS
+
+GO_R >>/** GO_R   **/** SR/SS
+GO_R ></** GO_R   **/@* SR/RS
+GO_R >_/** BACK_R #*/** SL/SS
+
+BACK_R #</** BACK_R **/** SL/SS
+BACK_R #>/** BACK_R **/** SL/SS
+BACK_R ##/** SHIFT1 **/** RR/SS
+
+SHIFT1 __/** SHIFT2 **/** UU/SS
+SHIFT1 !!/** CHECK  **/** SS/SS
+SHIFT2 __/** SHIFT2 **/** LL/SS
+SHIFT2 !!/** SHIFT3 **/** LL/SS
+SHIFT3 __/** CHECK  **/** RR/SS
+SHIFT3 !!/** SHIFT3 **/** LL/SS
