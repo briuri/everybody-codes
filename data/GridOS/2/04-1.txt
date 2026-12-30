@@ -1,0 +1,21 @@
+HEADS AA
+START == START ** SD
+START =| GO_D  ** DD
+
+GO_D || GO_D  ** DD
+GO_D |V GO_U  ** SS
+GO_U |V GO_U  ** UD
+GO_U =V WIPE  *_ SD
+GO_U =_ RESET ** SU
+WIPE =V WIPE  *_ SD
+WIPE =_ RESET ** SU
+
+RESET =_ RESET  ** SU
+RESET =| RESET  ** SU
+RESET =V RESET  ** SU
+RESET == SHIFT1 ** SD
+
+SHIFT1 ** SHIFT2 ** RR
+SHIFT2 =_ SHIFT2 ** RR
+SHIFT2 __ STOP   ** SS
+SHIFT2 =| GO_D   ** DD
