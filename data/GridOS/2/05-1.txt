@@ -1,0 +1,11 @@
+HEADS A/AAAA
+START ./.... MOVE */**** S/URDL
+MOVE  ./.### MOVE #/**** U/UUUU
+MOVE  ./#.## MOVE #/**** R/RRRR
+MOVE  ./##.# MOVE #/**** D/DDDD
+MOVE  ./###. MOVE #/**** L/LLLL
+MOVE  ./?### MOVE #/**** U/UUUU
+MOVE  ./#?## MOVE #/**** R/RRRR
+MOVE  ./##?# MOVE #/**** D/DDDD
+MOVE  ./###? MOVE #/**** L/LLLL
+MOVE  ?/**** STOP +/**** S/SSSS
